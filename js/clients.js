@@ -30,3 +30,14 @@ const checkUsername = (username) => {
     return valid;
 };
 
+export const checkEmail = (email) => {
+    let valid = false;
+    if(!isEmailValid(email.value)) {
+        showError(email, "El email no es valido.");
+    } else {
+        showSuccess(email);
+        valid = true;
+    }
+    return valid;
+}
+
