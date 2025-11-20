@@ -1,3 +1,9 @@
+:root {
+    --error-color: #dc3545;
+    --success-color: #28a745;
+    --warning-color: #ffc107;
+}
+
 h2{
     color: #333333;
     font-size: 36px;
@@ -16,16 +22,15 @@ form{
     display: inline-block;
     text-align: left;
     background-color: #ecd9d9dc;
-    padding: 20px;
+    padding: 40px;
     border-radius: 8px;
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
 }
 
 label{
-    display: block;
     margin-bottom: 10px;
     font-weight: bold;
-    color: #0e0000;
+    color: #493e3e;
 }
 
 button{
@@ -50,4 +55,20 @@ select{
     margin-bottom: 15px;
     border: 1px solid #ccc;
     border-radius: 4px;
+}
+
+
+
+.form-group.error input {
+    border-color: var(--error-color);
+    
+}
+
+.form-group.success input {
+    border-color: var(--success-color);
+}
+
+
+.form-group small {
+    color: var(--error-color);
 }

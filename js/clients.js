@@ -55,8 +55,7 @@ form.addEventListener("submit", async e => {
     const age = document.getElementById("age");
     const dni = document.getElementById("dni");
 
-    const isFormValid = 
-        checkName(name) && checkPhone(phone) && checkEmail(email) && checkAge(age) && checkDNI(dni);
+    const isFormValid = checkName(name) && checkPhone(phone) && checkEmail(email) && checkAge(age) && checkDNI(dni);
 
     if(isFormValid){
         try {

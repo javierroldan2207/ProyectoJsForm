@@ -7,8 +7,8 @@ const clientSelect = document.getElementById("clientId");
 const loadClients = async () => {
     try {
         const response = await fetch("http://localhost:3000/clients");
-        const clients = await response.json();
-        clients.forEach(client => {
+        const clients = await response.   json();
+        clients. forEach(client => {
             const option = document.createElement("option");
             option.value = client.id;       
             option.textContent = client.name;
@@ -19,7 +19,7 @@ const loadClients = async () => {
     }
 };
 
-const checkDate = date => {
+const checkDate =  date => {
     let valid = false;
     const selectedDate = new Date(date.value);
     const today = new Date();
