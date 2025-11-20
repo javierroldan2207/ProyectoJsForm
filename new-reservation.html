@@ -1,46 +1,54 @@
-<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css"> 
-<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Nueva Reserva</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Crear Reserva</h2>
+    <form>
+      <div class="form-group">
+        <label for="date">Fecha</label>
+        <input id="date" name="date" type="date">
+        <small></small>
+      </div>
+      <div class="form-group">
+        <label for="hour">Hora</label>
+        <input id="hour" name="hour" type="time">
+        <small></small>
+      </div>
+      <div class="form-group">
+        <label for="persons">Número de Personas</label>
+        <input id="persons" name="persons" type="number">
+        <small></small>
+      </div>
+      <div class="form-group">
+        <label for="clientId">Cliente</label>
+        <select id="clientId" name="clientId">
+          <option value="">Seleccione un cliente</option>
+        </select>
+        <small></small>
+      </div>
+      <div class="form-group">
+        <label for="activity">Actividad</label>
+        <select id="activity" name="activity">
+          <option value="">Seleccione una actividad</option>
+          <option value="run">Run</option>
+          <option value="jump">Jump</option>
+          <option value="climb">Climb</option>
+          <option value="kayak">Kayak</option>
+          <option value="tenis">Tenis</option>
+        </select>
+        <small></small>
+      </div>
+      <div class="form-group">
+        <button type="submit">Enviar</button>
+      </div>
+    </form>
+  </div>
 
-<form>
-  <div class="form-group row">
-    <label for="date" class="col-4 col-form-label">Date</label> 
-    <div class="col-8">
-      <input id="date" name="date" type="text" class="form-control">
-    </div>
-  </div>
-  <div class="form-group row">
-    <label for="hour" class="col-4 col-form-label">Hour</label> 
-    <div class="col-8">
-      <input id="hour" name="hour" type="text" class="form-control">
-    </div>
-  </div>
-  <div class="form-group row">
-    <label for="persons" class="col-4 col-form-label">Nº Persons</label> 
-    <div class="col-8">
-      <input id="persons" name="persons" type="text" class="form-control">
-    </div>
-  </div>
-  <div class="form-group row">
-    <label for="email" class="col-4 col-form-label">Id client</label> 
-    <div class="col-8">
-      <input id="email" name="email" type="text" class="form-control">
-    </div>
-  </div>
-   <div class="form-group row">
-    <label for="activity" class="col-4 col-form-label">Activity</label> 
-    <div class="col-8">
-      <select id="activity" name="activity" class="custom-select">
-        <option value="run">Run</option>
-        <option value="jump">Jump</option>
-        <option value="climb">Climb</option>
-        <option value="kayak">Kayak</option>
-        <option value="tenis">Tenis</option>
-      </select>
-    </div>
-  </div> 
-  <div class="form-group row">
-    <div class="offset-4 col-8">
-      <button name="submit" type="submit" class="btn btn-primary">Submit</button>
-    </div>
-  </div>
-</form>
+  <script type="module" src="./js/reservation.js"></script>
+</body>
+</html>

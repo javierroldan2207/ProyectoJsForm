@@ -1,0 +1,53 @@
+h2{
+    color: #333333;
+    font-size: 36px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+body{
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background-color: #7c7676a2;
+}
+
+form{
+    margin-top: 30px;
+    display: inline-block;
+    text-align: left;
+    background-color: #ecd9d9dc;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+label{
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: #0e0000;
+}
+
+button{
+    background-color: #a0eaf0a6;
+    color: rgb(7, 6, 6);
+    padding: 10px;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+input{
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+select{
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
